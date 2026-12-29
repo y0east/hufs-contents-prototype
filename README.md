@@ -6,9 +6,9 @@ SwiftUI 프로토타입 0.12와 같은 학습 흐름을 웹에서 바로 실행�
 
 설치나 빌드는 필요 없습니다.
 
-- **가장 간단한 방법:** `index.html`을 Chrome·Safari·Edge로 엽니다.
+- **배포 URL (바로 실행):** https://y0east.github.io/hufs-contents-prototype/
+- **로컬에서 여는 방법:** `index.html`을 Chrome·Safari·Edge로 엽니다.
 - **로컬 서버로 여는 방법 (선택):** 이 폴더에서 `python3 -m http.server 8000`을 실행하고 http://localhost:8000 에 접속합니다.
-- **배포:** 폴더 전체를 GitHub Pages·Netlify·Vercel에 정적 사이트로 올리면 됩니다. 별도 설정은 필요 없습니다.
 
 웹 폰트(Pretendard, Source Serif 4)는 CDN에서 불러옵니다. 오프라인이면 시스템 폰트로 표시됩니다.
 
